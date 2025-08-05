@@ -1,5 +1,5 @@
 ﻿using System.Xml.Linq;
-namespace ASSLINQ
+namespace LINQ_Assignment_01
 {
     class Product
     {
