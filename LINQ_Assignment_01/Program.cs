@@ -11,7 +11,16 @@ namespace LINQ_Assignment_01
             //result.print();
             #endregion
             #region Q2
-            var result = ProductList.Where(p => p.UnitsInStock != 0 && p.UnitPrice > 3.00M);
+            //var result = ProductList.Where(p => p.UnitsInStock != 0 && p.UnitPrice > 3.00M);
+            //result.print();
+            #endregion
+            #region Q3
+            String[] Arr = { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
+            var result = Arr.Select((Word, Index) => new
+            {
+                Word = Word,
+                Index = Index
+            }).Where(r => r.Index > r.Word.Length);
             result.print();
             #endregion
             #endregion
