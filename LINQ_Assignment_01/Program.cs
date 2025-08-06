@@ -24,9 +24,18 @@ namespace LINQ_Assignment_01
             //result.print();
             #endregion
             #endregion
-            #region LINQ - Projection Operators
-            var result = ProductList.Where(p => p.UnitsInStock == 0).First();
-            Console.WriteLine(result);
+            #region LINQ - Element Operators
+            #region Q1
+            //var result = ProductList.Where(p => p.UnitsInStock == 0).First();
+            //Console.WriteLine(result);
+            #endregion
+            #region Q2
+            Product result = ProductList.FirstOrDefault(p => p.UnitPrice > 1000)!;
+            if (result != null)
+                Console.WriteLine(result);
+            else
+                Console.WriteLine("No product found with price > 1000.00");
+            #endregion
             #endregion
             Console.ReadKey();
         }
